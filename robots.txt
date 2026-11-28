@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# 上線後請把 USERNAME 換成你的 GitHub 帳號
+Sitemap: https://USERNAME.github.io/occu-health/sitemap.xml
