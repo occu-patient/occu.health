@@ -1,6 +1,6 @@
 /* 健康生活地圖 occu.health — 離線快取
    每次更新網站時，把下面的版本號改掉（例如 v1.0.1），使用者就會拿到新版。 */
-const CACHE = 'occu-health-v1.0.1-b';
+const CACHE = 'occu-health-v1.0.1-h';
 const CORE = ['./', './index.html', './config.js', './custom.css', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png', './icons/favicon-48.png', './images/occu-patient-avatar.png', './privacy.html', './terms.html'];
 
 self.addEventListener('install', e => {
