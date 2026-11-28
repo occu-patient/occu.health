@@ -1,6 +1,5 @@
 /* occu.health 健康生活地圖｜網站設定檔
-   © 2026 Gwen（occu.patient）All rights reserved.
-   這個檔案沒有混淆，可以直接在 GitHub 上點「鉛筆」編輯，存檔後約 1 分鐘生效。 */
+   © 2026 Gwen（occu.patient）All rights reserved.*/
 window.OCCU_CONFIG = {
   // 真實瀏覽人次／線上人數：Google Apps Script「網頁應用程式」網址（結尾是 /exec）
   // 留空＝顯示「—」
